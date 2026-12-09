@@ -4,10 +4,10 @@
 	<groupId>org.pac4j.demos</groupId>
 	<artifactId>casserverpac4j</artifactId>
 	<packaging>war</packaging>
-	<version>8.0.5-SNAPSHOT</version>
+	<version>8.1.0-SNAPSHOT</version>
 
 	<properties>
-		<cas.version>8.0.5</cas.version>
+		<cas.version>8.1.0-RC4</cas.version>
 		<java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <lombok.version>1.18.46</lombok.version>
@@ -101,7 +101,7 @@
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
-				<version>4.1.0</version>
+				<version>4.2.0</version>
 				<configuration>
 					<mainClass>org.apereo.cas.web.CasWebApplication</mainClass>
 					<excludes>
